@@ -1,5 +1,6 @@
 /* eslint-disable react/jsx-no-target-blank */
 import styled from 'styled-components';
+import DongDongPark from './DongDongPark';
 import { Divider } from 'antd';
 import { TwitterCircleFilled, WeiboCircleFilled } from '@ant-design/icons';
 const Wrapper = styled.footer`
@@ -12,6 +13,15 @@ const Wrapper = styled.footer`
   .producthunt {
     margin-bottom: 0.5rem;
     z-index: 999;
+  }
+  .ddp {
+    z-index: 999;
+    margin-bottom: 0.8rem;
+    font-size: 0.7rem;
+    color: #999;
+    a {
+      color: #666;
+    }
   }
   .copyright,
   .icp {
@@ -50,6 +60,7 @@ export default function Footer() {
           @Zerosoul_Man
         </a>
       </div>
+      <DongDongPark lang="en" className="ddp" />
       <div className="copyright">
         Copyright © 2019 by
         <a href="//yangerxiao.com" target="_blank">
